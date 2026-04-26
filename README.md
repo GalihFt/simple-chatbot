@@ -1,5 +1,7 @@
 # Simple RAG Chatbot for NVIDIA Q1 FY2025
 
+**Live Demo:** https://simple-chatbot-nvidiaq1fy2025.streamlit.app/
+
 This app answers questions about **NVIDIA's First Quarter Fiscal 2025 results document**. It uses a parsed Markdown version of the report as the retrieval source, stores embeddings in a local Qdrant vector database, reranks retrieved chunks, and generates answers with Groq.
 
 This project is a continuation of [rag-practice](https://github.com/GalihFt/rag-practice). It was built as a follow-up project to deepen my understanding of Retrieval-Augmented Generation (RAG) by moving from notebook-based experimentation into a more complete application with a simple user interface.
