@@ -1,0 +1,10 @@
+﻿{
+  "markdown_path": "data/parsed/parsed_document.md",
+  "markdown_sha256": "00e102c34f00d748c146352aea0ad8f6f236adda810efa281b88cf21ae14f489",
+  "chunk_size": 800,
+  "chunk_overlap": 80,
+  "embedding_model": "BAAI/bge-base-en-v1.5",
+  "qdrant_collection": "document_embeddings",
+  "chunk_count": 33,
+  "built_at_utc": "2026-04-26T04:45:58.6508292Z"
+}

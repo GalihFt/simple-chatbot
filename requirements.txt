@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+langchain
+langchain-groq
+langchain-qdrant
+langchain-text-splitters
+langchain-community
+langchain-classic
+qdrant-client
+unstructured[md]
+fastembed
+flashrank
